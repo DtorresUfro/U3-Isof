@@ -139,7 +139,7 @@ public class RickMortyApiClient {
     private <T> List<T> obtenerTodasLasPaginas(
             URI primeraPagina,
             ParameterizedTypeReference<RickMortyApiPageDto<T>> tipoPagina,
-            boolean notFoundInicialSignificaListaVacia) {
+            boolean 404InicialSignificaListaVacia) {
         List<T> resultados = new ArrayList<>();
         Set<URI> paginasVisitadas = new HashSet<>();
         URI paginaActual = primeraPagina;
@@ -156,7 +156,7 @@ public class RickMortyApiClient {
                 pagina = obtener(paginaActual, tipoPagina);
             } catch (RestClientResponseException exception) {
                 if (esPrimeraPagina
-                        && notFoundInicialSignificaListaVacia
+                        && 404InicialSignificaListaVacia
                         && exception.getStatusCode().value() == 404) {
                     return List.of();
                 }

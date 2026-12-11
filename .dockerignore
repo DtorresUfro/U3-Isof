@@ -1,0 +1,8 @@
+.git
+.idea
+.codex
+.agents
+target
+.env
+.env.*
+*.log

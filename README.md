@@ -23,7 +23,7 @@ Incluye:
 
 Complete esta tabla antes de comenzar:
 
-| Integrante | Usuario GitHub | Desafíos |
-|------------|----------------|----------|
-|            |                | 1 y 3    |
-|            |                | 2 y 4    |
+| Integrante       | Usuario GitHub  | Desafíos |
+|------------------|-----------------|----------|
+| Diego Torres     | DtorresUfro     | 1 y 3    |
+| Barbara Sanhueza | BarbaraSanhueza | 2 y 4    |
